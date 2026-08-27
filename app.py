@@ -4,7 +4,7 @@ import math
 
 st.set_page_config(page_title="Desafío Integrador", page_icon="📐", layout="centered")
 
-st.title("📐 Desafío Integrador — Cálculo I")
+st.title("📐 Desafío Integrador")
 st.caption("Error absoluto, error relativo, Series de Taylor y propagación del error")
 st.write(
     "Ingresa tus propios datos en cada ejercicio y presiona **Calcular** para ver el "
