@@ -2,7 +2,7 @@ import streamlit as st
 import sympy as sp
 import math
 
-st.set_page_config(page_title="Desafío Integrador - Cálculo I", page_icon="📐", layout="centered")
+st.set_page_config(page_title="Desafío Integrador", page_icon="📐", layout="centered")
 
 st.title("📐 Desafío Integrador — Cálculo I")
 st.caption("Error absoluto, error relativo, Series de Taylor y propagación del error")
